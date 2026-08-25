@@ -26,6 +26,8 @@ python scripts/rgr_metrics.py evals/results/demo-evidence.json --output evals/re
 
 The demo creates an isolated temporary project and executes an actual RED failure, GREEN pass, refactor verification, full-suite run, and mutation check.
 
+For paired real-agent evaluation with hidden acceptance tests, see [benchmarks/README.md](benchmarks/README.md).
+
 ## Metrics
 
 - Process score: 0-100 from observable phase evidence.
