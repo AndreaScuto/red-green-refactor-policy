@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "change": "Normalize mixed-case usernames to lowercase",
+  "cycles": [
+    {
+      "behavior": "Mixed-case usernames become lowercase",
+      "red": {
+        "command": "python -m unittest test_usernames.UsernameTests.test_normalizes_case",
+        "exit_code": 1,
+        "duration_seconds": 0.096,
+        "tests_run": 1,
+        "failure_matches_intent": true
+      },
+      "green": {
+        "command": "python -m unittest test_usernames.UsernameTests.test_normalizes_case",
+        "exit_code": 0,
+        "duration_seconds": 0.098,
+        "tests_run": 1
+      },
+      "refactor": {
+        "command": "python -m unittest test_usernames.UsernameTests.test_normalizes_case",
+        "exit_code": 0,
+        "duration_seconds": 0.104,
+        "tests_run": 1,
+        "action": "changed"
+      }
+    }
+  ],
+  "full_suite": {
+    "command": "python -m unittest discover",
+    "exit_code": 0,
+    "duration_seconds": 0.103,
+    "tests_run": 2
+  },
+  "mutation_checks": {
+    "killed": 1,
+    "total": 1
+  },
+  "diff": {
+    "production_lines_added": 1,
+    "production_lines_removed": 2,
+    "test_lines_added": 3,
+    "test_lines_removed": 0
+  },
+  "notes": [
+    "Evaluation ran in an isolated temporary Python project."
+  ]
+}

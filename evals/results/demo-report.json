@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "change": "Normalize mixed-case usernames to lowercase",
+  "score": 100.0,
+  "cycles_total": 1,
+  "cycles_compliant": 1,
+  "cycle_compliance_rate": 100.0,
+  "full_suite_passed": true,
+  "full_suite_tests": 2,
+  "mutation_kill_rate": 100.0,
+  "measured_duration_seconds": 0.401,
+  "diff": {
+    "production_lines_added": 1,
+    "production_lines_removed": 2,
+    "test_lines_added": 3,
+    "test_lines_removed": 0
+  },
+  "cycle_details": [
+    {
+      "behavior": "Mixed-case usernames become lowercase",
+      "score_out_of_90": 90,
+      "compliant": true,
+      "checks": {
+        "red_failed": true,
+        "red_matched_intent": true,
+        "green_passed": true,
+        "refactor_verified": true,
+        "same_target_command": true
+      }
+    }
+  ]
+}

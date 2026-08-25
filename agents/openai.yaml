@@ -1,0 +1,4 @@
+interface:
+  display_name: "Red-Green-Refactor Policy"
+  short_description: "Enforce evidence-based Red-Green-Refactor cycles"
+  default_prompt: "Use $red-green-refactor-policy to implement this change with measured Red-Green-Refactor evidence."
